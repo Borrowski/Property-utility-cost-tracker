@@ -15,6 +15,13 @@ This solution consolidates expenditure data into a centralised reporting system 
 
 ## Interactive Dashboard
 
+[**View the Live Property Utility Intelligence V2.0 Dashboard**](https://docs.google.com/spreadsheets/d/1kf3tAgGsf31EZb5-FXSEsgYn196FiNH5K3dQ4rbTPxo/edit?gid=1570562508#gid=1570562508)
+
+The live solution is available in Google Sheets with view-only access. No software installation is required.
+
+Google Sheets is the recommended platform for this project. Full Microsoft Excel compatibility is a future enhancement.
+
+
 ![Dashboard](01_Dashboard.png)
 
 ### Key Features
