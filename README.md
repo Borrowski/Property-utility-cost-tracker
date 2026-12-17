@@ -1,41 +1,156 @@
-# Property Utility Cost Tracker
+
+# Property Utility Intelligence V2.0
 
 ## Project Overview
-This project is an interactive property utility cost dashboard created to analyse and monitor utility expenditure across a portfolio of properties.
 
-The dashboard tracks electricity, gas, water and council tax costs and provides a clear overview of portfolio spending using KPIs, pivot tables, charts and an interactive property slicer.
+Property Utility Intelligence V2.0 is an interactive financial monitoring and business intelligence solution developed in Google Sheets to analyse utility expenditure, monitor budgets, identify financial risks and support management decision-making across a property portfolio.
 
-## Dashboard Features
-- Total portfolio cost
-- Average property cost
-- Highest property cost
-- Lowest property cost
-- Total utility cost by property
-- Utility cost breakdown by property
-- Total cost by utility type
-- Interactive property slicer for filtering the dashboard
+This version transforms the original utility cost tracker into an automated budget monitoring and management reporting solution.
 
-## Key Insights
-- Total portfolio utility cost: £1,952
-- Average cost per property: £390.40
-- Highest property cost: £495
-- Lowest property cost: £303
-- Council Tax represents the largest utility-related cost category across the portfolio.
+## Business Problem
 
-## Tools & Techniques
+Property managers need to understand where money is being spent, identify budget overruns and prioritise areas requiring investigation.
+
+This solution consolidates expenditure data into a centralised reporting system that turns raw financial records into actionable business insights.
+
+## Interactive Dashboard
+
+![Dashboard](01_Dashboard.png)
+
+### Key Features
+
+- Interactive property-level filtering
+- Total portfolio expenditure
+- Average monthly cost per property record
+- Highest and lowest monthly costs
+- Budget variance analysis
+- Budget utilisation monitoring
+- Utility expenditure breakdown
+- Dynamic performance indicators
+
+## Management Summary
+
+![Management Summary](02_Management_Summary.png)
+
+The automated management summary provides:
+
+- Portfolio financial health assessment
+- Budget warning indicators
+- Recommended management actions
+- Overspending and underspending analysis
+- Priority property identification
+- Automated management insights
+- Expenditure category analysis
+- Dynamic over-budget exception reporting
+
+## Key Business Findings
+
+| Performance Metric | Result |
+|---|---:|
+| Properties monitored | 5 |
+| Monthly records | 10 |
+| Total expenditure | £4,033.00 |
+| Allocated budget | £4,040.00 |
+| Budget variance | -£7.00 |
+| Budget utilisation | 99.83% |
+| Total overspending | £98.00 |
+| Total underspending | £105.00 |
+| Over-budget records | 2 |
+| Priority property | P003 |
+
+Although the portfolio is £7 below its overall budget, two individual property records exceed their allocated budgets.
+
+Property P003 accounts for 88.78% of total overspending, making it the priority for investigation.
+
+Council Tax is the largest expenditure category, representing 36.95% of total portfolio expenditure.
+
+## Data Structure
+
+![Raw Data](03_Raw_Data.png)
+
+The dataset contains structured monthly property records covering:
+
+- Electricity
+- Gas
+- Water
+- Council Tax
+- Allocated budgets
+- Actual expenditure
+- Budget variance
+- Variance percentage
+- Financial status classification
+
+## Quality Assurance and Testing
+
+![QA Testing](04_QA_No_Exceptions.png)
+
+Scenario-based testing was conducted using a separate QA workbook to evaluate:
+
+- Dynamic calculation accuracy
+- New record processing
+- Budget exception detection
+- Zero-exception scenarios
+- Automated management recommendations
+- Dashboard responsiveness
+- Financial status classification
+
+Testing demonstrated that the reporting system responds to changes in expenditure and budget performance.
+
+## Tools and Techniques
+
 - Google Sheets
-- Microsoft Excel
 - Pivot tables
-- Data visualisation
-- KPI reporting
 - Interactive slicers
-- Data analysis
-- Dashboard design
+- Conditional formatting
+- Conditional aggregation
+- Lookup functions
+- Logical functions
+- Dynamic filtering and sorting
+- Data visualisation
+- Financial variance analysis
+- Scenario-based quality assurance
 
 ## Skills Demonstrated
-This project demonstrates my ability to organise property cost data, analyse expenditure, build management KPIs and create an interactive dashboard that can support utility cost monitoring and decision-making.
 
-## Project File
-The Excel version of the interactive dashboard is included in this repository.
-## Dashboard Preview 
-![Property Utility Cost Tracker Dashboard](dashboard%20preview.png)
+- Data analysis
+- Business intelligence
+- Financial reporting
+- Budget monitoring
+- Risk identification
+- Dashboard development
+- Business problem-solving
+- Data validation
+- Management reporting
+- Quality assurance
+
+## Version History
+
+### V1.0 - Property Utility Cost Tracker
+
+- Basic expenditure monitoring
+- Interactive dashboard
+- Property-level analysis
+
+### V2.0 - Property Utility Intelligence
+
+- Integrated budget monitoring
+- Automated financial risk classification
+- Management summary
+- Priority analysis
+- Exception reporting
+- Automated business insights
+- Scenario-based quality assurance
+
+## Future Development
+
+- SQL database integration
+- Python-based analytical automation
+- Historical expenditure forecasting
+- Automated reporting workflows
+- AI agent skill integration
+
+## Author
+
+Joel O.
+
+Developed as a practical data analytics and business intelligence portfolio project focused on transforming financial data into actionable management insights.
